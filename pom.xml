@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>dev.pi</groupId>
+    <groupId>welsione.pi</groupId>
     <artifactId>pi-java-sdk</artifactId>
     <version>0.1.0</version>
     <packaging>jar</packaging>
@@ -141,7 +141,7 @@
                 <configuration>
                     <archive>
                         <manifestEntries>
-                            <Automatic-Module-Name>dev.pi.sdk</Automatic-Module-Name>
+                            <Automatic-Module-Name>welsione.pi.sdk</Automatic-Module-Name>
                             <Implementation-Title>pi-java-sdk</Implementation-Title>
                             <Implementation-Version>${project.version}</Implementation-Version>
                         </manifestEntries>

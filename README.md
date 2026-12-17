@@ -85,7 +85,7 @@ Then depend on it from Maven:
 
 ```xml
 <dependency>
-    <groupId>dev.pi</groupId>
+    <groupId>welsione.pi</groupId>
     <artifactId>pi-java-sdk</artifactId>
     <version>0.1.0</version>
 </dependency>
@@ -94,7 +94,7 @@ Then depend on it from Maven:
 Or Gradle:
 
 ```groovy
-implementation("dev.pi:pi-java-sdk:0.1.0")
+implementation("welsione.pi:pi-java-sdk:0.1.0")
 ```
 
 The build also produces `-sources.jar` and `-javadoc.jar` artifacts in `target/`.
@@ -102,9 +102,9 @@ The build also produces `-sources.jar` and `-javadoc.jar` artifacts in `target/`
 ## Quick Start
 
 ```java
-import dev.pi.sdk.ai.ThinkingLevel;
-import dev.pi.sdk.core.CreateAgentSessionResult;
-import dev.pi.sdk.core.Pi;
+import welsione.pi.sdk.ai.ThinkingLevel;
+import welsione.pi.sdk.core.CreateAgentSessionResult;
+import welsione.pi.sdk.core.Pi;
 import java.util.List;
 
 public class Main {
@@ -163,8 +163,8 @@ Message.AssistantMessage message = stream.awaitResult();
 mvn package
 mvn dependency:build-classpath -Dmdep.outputFile=cp.txt
 java -cp "target/pi-java-sdk-0.1.0.jar:$(cat cp.txt)" \
-  dev.pi.sdk.cli.PiCli --model anthropic/claude-sonnet-4-5 "list the files in this directory"
-java -cp "target/pi-java-sdk-0.1.0.jar:$(cat cp.txt)" dev.pi.sdk.cli.PiCli --repl
+  welsione.pi.sdk.cli.PiCli --model anthropic/claude-sonnet-4-5 "list the files in this directory"
+java -cp "target/pi-java-sdk-0.1.0.jar:$(cat cp.txt)" welsione.pi.sdk.cli.PiCli --repl
 ```
 
 ## Configuration
@@ -207,21 +207,21 @@ wired across the chat adapters and image/classifier options, with extension even
 ## Architecture
 
 ```
-dev.pi.sdk.ai        ← pi-ai: messages/content blocks, model catalogs, credentials, streaming,
+welsione.pi.sdk.ai        ← pi-ai: messages/content blocks, model catalogs, credentials, streaming,
                        image + classifier APIs, provider adapters, faux provider, virtual
                        models, model collections (`ModelCollections`), lazy streams
-dev.pi.sdk.agent     ← agent loop, steering/follow-up queues, serial/parallel tools, hooks, events
-dev.pi.sdk.session   ← v3 JSONL session tree, context building, compaction, branch summaries,
+welsione.pi.sdk.agent     ← agent loop, steering/follow-up queues, serial/parallel tools, hooks, events
+welsione.pi.sdk.session   ← v3 JSONL session tree, context building, compaction, branch summaries,
                        forking, listing
-dev.pi.sdk.tools     ← read/write/edit/bash/powershell/grep/find/ls + operations/options
-dev.pi.sdk.core      ← Pi facade, AgentSession, AgentSessionRuntime, SettingsManager,
+welsione.pi.sdk.tools     ← read/write/edit/bash/powershell/grep/find/ls + operations/options
+welsione.pi.sdk.core      ← Pi facade, AgentSession, AgentSessionRuntime, SettingsManager,
                        DefaultResourceLoader, ModelRuntime/ModelResolver, skills, prompts,
                        context files, image resize/convert, trust, packages, cache warmer,
                        auto-retry, extension runtime, print/RPC modes, theme/text helpers
-dev.pi.sdk.mcp       ← MCP stdio + Streamable HTTP client, tool adapters (`mcp__server__tool`)
-dev.pi.sdk.rpc       ← JSONL RPC server/client
-dev.pi.sdk.cli       ← CLI argument parser + demo REPL
-dev.pi.sdk.util      ← Json, CancellationToken, Ids
+welsione.pi.sdk.mcp       ← MCP stdio + Streamable HTTP client, tool adapters (`mcp__server__tool`)
+welsione.pi.sdk.rpc       ← JSONL RPC server/client
+welsione.pi.sdk.cli       ← CLI argument parser + demo REPL
+welsione.pi.sdk.util      ← Json, CancellationToken, Ids
 ```
 
 ## Extensions
