@@ -1,0 +1,15 @@
+pi-java-sdk
+Copyright (c) 2026 welsione
+
+This project is a Java port of the pi coding agent SDK
+(@earendil-works/pi-coding-agent), Copyright (c) Earendil Works and pi
+contributors, distributed under the MIT License:
+https://github.com/earendil-works/pi
+
+The project also uses the following open-source libraries:
+- Jackson (Apache License 2.0)
+- OkHttp and okhttp-sse (Apache License 2.0)
+- java-diff-utils (Apache License 2.0)
+- TwelveMonkeys ImageIO (BSD 3-Clause)
+- AWS SDK for Java v2 (Apache License 2.0)
+- JUnit Jupiter (Eclipse Public License 2.0)

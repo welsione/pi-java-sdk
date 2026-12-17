@@ -1,0 +1,38 @@
+# Build output
+target/
+dist/
+out/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+.mvn/timing.properties
+dependency-reduced-pom.xml
+release.properties
+pom.xml.releaseBackup
+pom.xml.tag
+pom.xml.next
+
+# IDE / editor
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs / local env
+*.log
+.env
+.env.*
+!.env.example
