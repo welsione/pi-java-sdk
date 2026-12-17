@@ -1,6 +1,5 @@
 # pi-java-sdk
 
-[![CI](https://github.com/welsione/pi-java-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/welsione/pi-java-sdk/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Java 17+](https://img.shields.io/badge/Java-17%2B-blue.svg)](https://adoptium.net/)
 [![Maven](https://img.shields.io/badge/Maven-3.6%2B-c71a36.svg)](https://maven.apache.org/)
