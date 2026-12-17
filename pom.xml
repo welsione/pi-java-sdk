@@ -51,7 +51,7 @@
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <jackson.version>2.17.2</jackson.version>
         <junit.version>5.10.2</junit.version>
-        <okhttp.version>4.12.0</okhttp.version>
+        <okhttp.version>5.5.1</okhttp.version>
         <diffutils.version>4.18</diffutils.version>
     </properties>
 
